@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-poppins), "Poppins", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-title: var(--font-rubik), "Rubik", sans-serif;
+  --font-heading: var(--font-rubik), "Rubik", sans-serif;
+  --font-mono: var(--font-sans);
+
+  --color-rently-canvas: #F7F4EF;
+  --color-rently-card: #EDE8DF;
+  --color-rently-surface: #FAF8F5;
+  --color-rently-border: #DFD9CE;
+  --color-rently-primary: #134E4A;
+  --color-rently-primary-hover: #0F3F3C;
+  --color-rently-secondary: #D97724;
+  --color-rently-secondary-hover: #C0651B;
+  --color-rently-lagoon: #D5ECE9;
+  --color-rently-lagoon-ink: #0F3D39;
+  --color-rently-ink: #1F2928;
+  --color-rently-muted: #616E6C;
+}
+
+@layer base {
+
+  html,
+  body {
+    background-color: #F7F4EF;
+    color: #1F2928;
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6,
+  .font-title {
+    font-family: var(--font-title);
+    text-transform: capitalize;
+  }
+}
